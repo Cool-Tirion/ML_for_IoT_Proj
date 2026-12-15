@@ -1,0 +1,26 @@
+results 20261215_132030
+found ['WristFL1', 'WristFL2']
+connected WristFL1 196
+connected WristFL2 196
+Restored completed FedAvg from 20261215_131118 restarting local controls
+Local initial model CRC verified 1232188306
+Local 1 validation [0.835, 0.8284] train ms [5585, 5673] s 19.9
+Local 2 validation [0.9202, 0.8672] train ms [5568, 4409] s 11.5
+Local 3 validation [0.9472, 0.8714] train ms [5588, 5818] s 11.8
+Local 4 validation [0.9419, 0.8512] train ms [5593, 5795] s 11.7
+Local 5 validation [0.935, 0.8614] train ms [5558, 5601] s 11.5
+Local 6 validation [0.943, 0.9018] train ms [5570, 5615] s 11.5
+Local 7 validation [0.9421, 0.915] train ms [5590, 5768] s 11.8
+Local 8 validation [0.9376, 0.9002] train ms [5531, 5816] s 11.7
+Local 9 validation [0.9475, 0.919] train ms [4946, 5636] s 11.4
+Local 10 validation [0.9433, 0.9242] train ms [5554, 5593] s 11.5
+Local 11 validation [0.9423, 0.9064] train ms [5588, 5726] s 11.7
+Local 12 validation [0.9268, 0.8931] train ms [5571, 5822] s 11.8
+Local 13 validation [0.9247, 0.8897] train ms [5560, 5663] s 11.5
+Local 14 validation [0.9424, 0.9134] train ms [5570, 5588] s 11.6
+Local 15 validation [0.9337, 0.9106] train ms [5488, 5685] s 11.6
+Local 16 validation [0.9325, 0.9263] train ms [5560, 4266] s 20.0
+FedAvg [0.9485639656173027, 0.9570687938825483, 0.9509186628142774] 0.9521838074380428
+Local1 [0.9314723340447756, 0.8235952672564378, 0.7927943903260893] 0.8492873305424342
+Local2 [0.6731765087365322, 0.9357196983731804, 0.9305845257456841] 0.8464935776184656
+complete

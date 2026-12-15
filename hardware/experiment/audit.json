@@ -1,0 +1,24 @@
+{
+  "first_epoch_abs_error": {
+    "Client1": {
+      "maximum": 1.0728836059570312e-06,
+      "mean": 2.273498722615841e-07
+    },
+    "Client2": {
+      "maximum": 1.043081283569336e-06,
+      "mean": 1.9084866664798028e-07
+    },
+    "Global": {
+      "maximum": 8.344650268554688e-07,
+      "mean": 1.7902917193168832e-07
+    }
+  },
+  "total_round_seconds": 668.3589999999999,
+  "mean_client_ms": [
+    5477.697375,
+    5492.10446875
+  ],
+  "fedavg_round_seconds": 29.103499999999997,
+  "independent_round_seconds": 12.668937499999998,
+  "confusion_count_distance": 0
+}

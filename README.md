@@ -2,9 +2,21 @@
 
 Recognize left-click and right-click gestures from a wrist-mounted Arduino Nano 33 BLE. The board samples a six-axis IMU at 50 Hz and sends three class probabilities over USB every 100 ms. The desktop monitor displays the predictions without generating mouse clicks.
 
-This repository contains the labeled recordings, a two-client FedAvg simulation, two independently trained models, the trained checkpoints, evaluation tables, and Arduino firmware for recording and inference. **Training runs on the computer. Inference runs on the microcontroller.** The simulation keeps each client's examples in its own training loop and averages parameters in memory. It does not use a Bluetooth link or provide a privacy guarantee.
+This repository includes [on-device CNN training and BLE aggregation](hardware/README.md) and a separate NumPy simulation. The two Arduino clients train and evaluate locally. The host averages the full parameter vectors and returns the global model over BLE. The same Arduino hardware can run the real-time inference sketch after training.
 
-## Results
+## Arduino experiment
+
+Mean window-level macro F1 across the three test participants, with no classification post-processing.
+
+| Training method | Participant 1 | Participant 2 | Participant 3 | Mean |
+| --- | ---: | ---: | ---: | ---: |
+| Local 1 | 93.15% | 82.36% | 79.28% | 84.93% |
+| Local 2 | 67.32% | 93.57% | 93.06% | 84.65% |
+| **FedAvg** | **94.86%** | **95.71%** | **95.09%** | **95.22%** |
+
+See the [on-device results](hardware/experiment/test.csv), [BLE training instructions](hardware/README.md) and [board-trained FedAvg checkpoint](hardware/experiment/FedAvg.npz). Run `python -m hardware.audit hardware/experiment` to verify the recorded aggregation and regenerate the board-trained inference sketch under `hardware/experiment/gesture/`. The simulation instructions below use the separate simulation weights in `models/`.
+
+## Computer simulation results
 
 Window-level macro F1 on each participant's test recording, using the class with the highest output probability. Each participant contributes equally to the mean.
 

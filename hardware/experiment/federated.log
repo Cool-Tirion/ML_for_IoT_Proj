@@ -1,0 +1,24 @@
+results 20261215_131118
+found ['WristFL1', 'WristFL2']
+connected WristFL1 196
+connected WristFL2 196
+FedAvg initial model CRC verified 1232188306
+FedAvg 1 validation [0.6566, 0.7961] train ms [5562, 5725] s 29.3
+FedAvg 2 validation [0.879, 0.9022] train ms [5431, 5614] s 29.0
+FedAvg 3 validation [0.9001, 0.9067] train ms [5585, 3903] s 29.4
+FedAvg 4 validation [0.9075, 0.9184] train ms [5583, 5659] s 29.3
+FedAvg 5 validation [0.9166, 0.9225] train ms [5579, 5729] s 29.4
+FedAvg 6 validation [0.9319, 0.9219] train ms [3647, 5638] s 27.3
+FedAvg 7 validation [0.9385, 0.9256] train ms [5580, 5784] s 29.3
+FedAvg 8 validation [0.9433, 0.9303] train ms [5584, 5566] s 29.1
+FedAvg 9 validation [0.9466, 0.9298] train ms [5564, 4145] s 29.4
+FedAvg 10 validation [0.9554, 0.9317] train ms [5586, 5689] s 29.2
+FedAvg 11 validation [0.9479, 0.9377] train ms [5571, 5790] s 29.3
+FedAvg 12 validation [0.9419, 0.9371] train ms [5571, 5617] s 29.3
+FedAvg 13 validation [0.953, 0.9325] train ms [5562, 5859] s 29.2
+FedAvg 14 validation [0.9592, 0.9353] train ms [5568, 5590] s 28.6
+FedAvg 15 validation [0.9571, 0.939] train ms [5330, 5353] s 29.2
+FedAvg 16 validation [0.9587, 0.9413] train ms [5564, 5612] s 29.1
+Local initial model CRC verified 1232188306
+Local 1 validation [0.835, 0.8284] train ms [5559, 5818] s 20.0
+Local 2 validation [0.9202, 0.8672] train ms [5558, 5634] s 11.6
