@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.pytest_cache/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+/output/
+/recordings/
+/build/
+*.elf
+*.hex
+*.bin
+*.map

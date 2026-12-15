@@ -1,0 +1,9 @@
+{
+  "data/1/train.csv": "2a832829a3635ae985ab76d129582a78d2710aee9a1b09b5a487c76f594b93db",
+  "data/1/validation.csv": "f8cdc23e5807114f7841fc5d45a1dd39cc8c06cdf1ceeeac9aae52b2cd0c0003",
+  "data/1/test.csv": "91202f9d7ede062f70722fea6754b1c4124d7a5e37057bce29dffcbdd2420411",
+  "data/2/train.csv": "9a5244738bab9afd9afa4fb92eed0adee1a384537dd6dbc1cd3d519f6d40d0d4",
+  "data/2/validation.csv": "55310c13fe6a24cdee46306fa2e82c46a50fdd563a6ed2c8bb2df71073a563e1",
+  "data/2/test.csv": "817abf114d4b73c3c5b6954eb893a5cd4c82d790e7316229c149941a9650f155",
+  "data/3/test.csv": "3594e94bb79956e4859e7e5c86b83ada2af73273d16ac687e728da8f48760ec5"
+}

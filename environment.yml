@@ -1,0 +1,13 @@
+name: gesture-cnn
+channels:
+  - defaults
+dependencies:
+  - python=3.12.7
+  - numpy=1.26.4=py312hfd52020_0
+  - numpy-base=1.26.4=py312h4dde369_0
+  - mkl=2023.1.0
+  - threadpoolctl=3.5.0
+  - tk
+  - pip
+  - pip:
+      - pyserial==3.5
